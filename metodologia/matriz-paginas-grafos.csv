@@ -1,0 +1,14 @@
+url,intencao,pergunta,grafo_1,grafo_2,grafo_3,data,status
+https://dapura.ia.br/,institucional/compra,O que é daPura AEO e como contratar?,G2,G6,G7,2026-12-27,proposta_de_ancoragem_editorial
+https://dapura.ia.br/aeo/,servico,O que é a daPura AEO?,G2,G4,G7,2026-12-27,proposta_de_ancoragem_editorial
+https://dapura.ia.br/aeo/o-que-e-aeo/,informacional,O que é AEO?,G1,G2,G6,2026-12-27,proposta_de_ancoragem_editorial
+https://dapura.ia.br/aeo/geo-e-seo-para-ia/,comparacao,"Qual a diferença entre GEO, SEO e AEO?",G1,G2,G3,2026-12-27,proposta_de_ancoragem_editorial
+https://dapura.ia.br/aeo/grafo-semantico/,informacional,O que é grafo semântico?,G4,G5,G6,2026-12-27,proposta_de_ancoragem_editorial
+https://dapura.ia.br/aeo/como-aparecer-no-chatgpt/,problema,Como aparecer no ChatGPT?,G2,G3,G7,2026-12-27,proposta_de_ancoragem_editorial
+https://dapura.ia.br/aeo/entidade-e-wikidata/,informacional,Quando ligar uma empresa ao Wikidata?,G4,G5,G7,2026-12-27,proposta_de_ancoragem_editorial
+https://dapura.ia.br/aeo/auditoria/,conversao,Como diagnosticar presença em IA?,G2,G7,G8,2026-12-27,proposta_de_ancoragem_editorial
+https://dapura.ia.br/aeo/precos/,compra,Quanto custa a daPura AEO?,G2,G6,G8,2026-12-27,proposta_de_ancoragem_editorial
+https://dapura.ia.br/case-doctoramo/,prova,Qual é o case da daPura AEO?,G6,G7,G8,2026-12-27,proposta_de_ancoragem_editorial
+https://dapura.ia.br/faq/,objecao,Quais dúvidas frequentes sobre AEO e a daPura?,G2,G6,G7,2026-12-27,proposta_de_ancoragem_editorial
+https://dapura.ia.br/blog/,educacional,Quais conteúdos da daPura estão disponíveis?,G1,G2,G6,2026-12-27,proposta_de_ancoragem_editorial
+https://dapura.ia.br/missao-visao-valores/,institucional,Qual a missão e os valores da daPura?,G4,G6,G7,2026-12-27,proposta_de_ancoragem_editorial

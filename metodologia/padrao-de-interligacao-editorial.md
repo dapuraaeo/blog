@@ -1,3 +1,4 @@
-# Padrão de interligação editorial
+# Interligação editorial AEO Master Elite
+Para cada publicação, registrar: ID da pauta, intenção, pergunta central, entidade principal, URL canônica, 3 grafos selecionados por pertinência, fontes primárias e publicação anterior relacionada. Inserir uma referência descritiva à página oficial e à publicação anterior quando útil ao leitor; não forçar links irrelevantes. Em todos os canais, a mesma fonte canônica contém a versão completa. Alternar os grafos pertinentes de maneira planejada, sem repetição artificial; cada texto precisa trazer informação original. Não publicar em massa variações mínimas para manipular mecanismos.
 
-Artigos ligados por intenção, entidade e próxima leitura, sem links órfãos.
+Gate: fonte primária próxima da alegação, autoria e data, pergunta/resposta consistente com o HTML, links funcionais, sem números inventados, status publicado confirmado. Registrar aceitação e atualização no índice e na matriz de monitoramento.

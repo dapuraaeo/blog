@@ -1,10 +1,9 @@
-# Blog — Fundamentos
+# Fundamentos publicados
 
-- [O que é AEO?](https://dapura.ia.br/blog/o-que-e-aeo/)
-- [AEO vs. GEO vs. SEO](https://dapura.ia.br/blog/aeo-vs-geo-vs-seo/)
-- [Por que a IA não cita a sua empresa?](https://dapura.ia.br/blog/por-que-ia-nao-cita-sua-empresa/)
-- [Como fazer a IA recomendar sua empresa](https://dapura.ia.br/blog/como-fazer-ia-recomendar-empresa/)
-- [llms.txt: o que é e para que serve](https://dapura.ia.br/blog/llms-txt-o-que-e/)
-- [Schema.org para AEO](https://dapura.ia.br/blog/schema-org-para-aeo/)
+- [O que é AEO?](https://dapura.ia.br/aeo/o-que-e-aeo/)
+- [GEO e SEO para IA](https://dapura.ia.br/aeo/geo-e-seo-para-ia/)
+- [Como aparecer no ChatGPT](https://dapura.ia.br/aeo/como-aparecer-no-chatgpt/)
+- [Grafo semântico](https://dapura.ia.br/aeo/grafo-semantico/)
+- [Entidade e Wikidata](https://dapura.ia.br/aeo/entidade-e-wikidata/)
 
-Conteúdo canônico no site; este índice só aponta.
+A leitura técnica publicada no site é canônica.

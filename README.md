@@ -12,3 +12,6 @@ O conteúdo canônico vive em https://dapura.ia.br/blog/. O índice não deve du
 [Mercado e próximas publicações](mercado/indice.md) — somente promover ao índice publicado após HTTP 200, canonical correto e conteúdo substantivo. [Metodologia editorial](metodologia.md).
 
 Links estratégicos: https://dapura.ia.br/aeo/auditoria/, https://dapura.ia.br/aeo/precos/ e https://dapura.ia.br/faq/.
+
+## Biblioteca temática publicada
+[16 páginas-pilar dos eixos E01–E16](pilares/README.md), com definições, fontes, conexões e 48 FAQs locais. [Observatório](https://dapura.ia.br/observatorio/): método e futuras séries verificáveis. O índice de pautas continua separado.

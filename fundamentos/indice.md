@@ -7,3 +7,6 @@
 - [Entidade e Wikidata](https://dapura.ia.br/aeo/entidade-e-wikidata/)
 
 A leitura técnica publicada no site é canônica.
+
+## Páginas-pilar publicadas
+[Índice dos 16 eixos e conexões](../pilares/README.md).

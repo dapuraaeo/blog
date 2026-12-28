@@ -8,3 +8,6 @@
 6. Ao publicar, atualizar índice do blog, monitoramento (perguntas fixas) e estrutura 04.
 
 Blog: https://dapura.ia.br/blog/
+
+## Integração com os 16 eixos
+Cada pauta recebe um eixo de E01–E16, três grafos pertinentes (ver [matriz editorial](metodologia/matriz-paginas-grafos.csv)), uma URL canônica só quando publicada e fontes primárias para as afirmações. A página-pilar é o núcleo de navegação; links internos devem ser semanticamente pertinentes, inclusive a publicação anterior quando útil ao leitor e já disponível. Usar título e descrição próprios por canal, sem duplicar texto nem criar citações artificiais. O observatório registra resultados medidos e não projeções.

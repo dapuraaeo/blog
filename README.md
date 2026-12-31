@@ -18,3 +18,13 @@ Links estratégicos: https://dapura.ia.br/aeo/auditoria/, https://dapura.ia.br/a
 
 ## Canal editorial externo — Blogger
 Perfil oficial: [daPura AEO no Blogger](https://dapuraaeo.blogspot.com/), confirmado em 30/12/2026 e conectado ao site oficial. É um canal editorial complementar; o site https://dapura.ia.br/blog/ permanece a referência canônica. Na conferência inicial o canal ainda não tinha artigos publicados. Não registrar pautas como publicações nem presumir indexação ou preferência dos motores por uma plataforma.
+
+## R215 — arquitetura, navegação e intenção
+
+R215 — 2026-12-31. HTML comparado à fonte R215; o estado HTTP das alterações depende de conferência pública. Esta referência não comprova indexação nem desempenho.
+
+[Arquitetura semântica oficial](https://dapura.ia.br/aeo/entidade-e-wikidata/#arquitetura-semantica): 3 níveis, 16 eixos, 8 grafos, 51 relações tipadas, 172 registros conceituais e 81 QIDs distintos registrados; vínculo editorial não equivale à identidade Wikidata. [Catálogo de referências](https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81).
+
+[Biblioteca temática](https://dapura.ia.br/blog/): 16 grupos (pilares), 41 subgrupos com âncoras próprias e 1.000 temas/lemas planejados, não artigos publicados. O [mapa único de subgrupos e exemplos de intenção](https://github.com/dapuraaeo/blog/blob/main/pilares/subgrupos.csv) organiza consultas de clientes como hipóteses editoriais, não volumes medidos.
+
+[FAQ central](https://dapura.ia.br/faq/): 118 perguntas; 48 FAQs locais (3 em cada pilar) e 14 destaques na home. Não confundir as três contagens.

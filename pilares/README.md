@@ -1,6 +1,6 @@
 # Biblioteca temática — 16 páginas-pilar publicadas
 
-Verificadas em 2026-12-28: HTTP 200, canonical próprio, 1 H1, definição e conceitos subordinados, relações, aplicações práticas, limites, fontes e 3 FAQs por página, com 48 perguntas locais. O [FAQ central](https://dapura.ia.br/faq/) mantém 101. A matriz de grafos é orientação editorial local, não relação formal Wikidata.
+Verificadas em 2026-12-28: HTTP 200, canonical próprio, 1 H1, definição e conceitos subordinados, relações, aplicações práticas, limites, fontes e 3 FAQs por página, com 48 perguntas locais. Na verificação histórica, o [FAQ central](https://dapura.ia.br/faq/) mantinha 101. A matriz de grafos é orientação editorial local, não relação formal Wikidata.
 
 | Eixo | Página-pilar oficial | Três grafos propostos | FAQ local |
 |---|---|---|---|
@@ -24,3 +24,19 @@ Verificadas em 2026-12-28: HTTP 200, canonical próprio, 1 H1, definição e con
 [Índice CSV](indice.csv) · [48 ligações entre pilares](links.csv) · [Referências declaradas](fontes.csv) · [Observatório](https://dapura.ia.br/observatorio/) · [Dossiês e inventário](https://github.com/dapuraaeo/docs/tree/main/paginas).
 
 O manual de 1.000 pautas orienta a alimentação progressiva; pauta, pilar e artigo publicado são estados distintos. Não afirmar indexação, posicionamento ou publicação dos 1.000 artigos.
+
+## Pesquisa qualitativa R215 — evidência e limites
+
+Foram executadas 16 consultas de pesquisa em quatro lotes no mecanismo web. [Consultas e observações agregadas](consultas-observadas.csv). Os 41 exemplos da matriz são hipóteses editoriais, não frequência de busca medida, autocomplete, logs, volume, CPC, intenção de usuários reais ou dados Search Console/Trends. Revisar hipóteses quando houver dados autorizados e denominadores. Fontes técnicas S01–S23: [matriz de auditoria](https://github.com/dapuraaeo/semantica/blob/main/wikidata/fontes-auditoria-20261231.csv), namespace próprio; não equivale a validação independente de resultados. As consultas observadas não associam ranking individual a cada frase.
+
+## R215 — arquitetura, navegação e intenção
+
+R215 — 2026-12-31. HTML comparado à fonte R215; o estado HTTP das alterações depende de conferência pública. Esta referência não comprova indexação nem desempenho.
+
+[Arquitetura semântica oficial](https://dapura.ia.br/aeo/entidade-e-wikidata/#arquitetura-semantica): 3 níveis, 16 eixos, 8 grafos, 51 relações tipadas, 172 registros conceituais e 81 QIDs distintos registrados; vínculo editorial não equivale à identidade Wikidata. [Catálogo de referências](https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81).
+
+[Biblioteca temática](https://dapura.ia.br/blog/): 16 grupos (pilares), 41 subgrupos com âncoras próprias e 1.000 temas/lemas planejados, não artigos publicados. O [mapa único de subgrupos e exemplos de intenção](https://github.com/dapuraaeo/blog/blob/main/pilares/subgrupos.csv) organiza consultas de clientes como hipóteses editoriais, não volumes medidos.
+
+[FAQ central](https://dapura.ia.br/faq/): 118 perguntas; 48 FAQs locais (3 em cada pilar) e 14 destaques na home. Não confundir as três contagens.
+
+As 48 ligações entre pilares foram preservadas. O CSV dos subgrupos registra âncoras e hipóteses, não intenção efetivamente medida.

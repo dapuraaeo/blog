@@ -15,3 +15,6 @@ Links estratégicos: https://dapura.ia.br/aeo/auditoria/, https://dapura.ia.br/a
 
 ## Biblioteca temática publicada
 [16 páginas-pilar dos eixos E01–E16](pilares/README.md), com definições, fontes, conexões e 48 FAQs locais. [Observatório](https://dapura.ia.br/observatorio/): método e futuras séries verificáveis. O índice de pautas continua separado.
+
+## Canal editorial externo — Blogger
+Perfil oficial: [daPura AEO no Blogger](https://dapuraaeo.blogspot.com/), confirmado em 30/12/2026 e conectado ao site oficial. É um canal editorial complementar; o site https://dapura.ia.br/blog/ permanece a referência canônica. Na conferência inicial o canal ainda não tinha artigos publicados. Não registrar pautas como publicações nem presumir indexação ou preferência dos motores por uma plataforma.

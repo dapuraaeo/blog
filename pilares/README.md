@@ -40,3 +40,7 @@ R215 — 2026-12-31. HTML comparado à fonte R215; o estado HTTP das alteraçõe
 [FAQ central](https://dapura.ia.br/faq/): 118 perguntas; 48 FAQs locais (3 em cada pilar) e 14 destaques na home. Não confundir as três contagens.
 
 As 48 ligações entre pilares foram preservadas. O CSV dos subgrupos registra âncoras e hipóteses, não intenção efetivamente medida.
+
+## R216 — FAQ editorial
+
+Fonte R216 integralmente comparada; HTTP não confirmado nesta revisão. O FAQ central preserva 118 pares visíveis/estruturados; os 14 destaques da home e as 4 perguntas da página [O que é AEO?](https://dapura.ia.br/aeo/o-que-e-aeo/) continuam visíveis, mas não repetidos em FAQPage. Mantidas 48 perguntas locais únicas dos pilares e demais perguntas contextuais. Sem alegação de ganho de ranking, indexação ou rich result. Manual Mestre v2.7: 1.000 temas/lemas históricos preservados, três grafos por tema, 16 grupos e 41 subgrupos com âncoras verificadas; oito controles editoriais. Planejamento privado, não comprova publicação de artigos nem ranking. As 48 ligações editoriais foram preservadas.

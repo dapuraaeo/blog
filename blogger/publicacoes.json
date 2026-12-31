@@ -1,0 +1,33 @@
+{
+  "versao": "R221",
+  "canal": "https://dapuraaeo.blogspot.com/",
+  "organizacao": "https://dapura.ia.br/#organizacao",
+  "publicacoes": [
+    {
+      "id": "BLG-20261231-001",
+      "url": "https://dapuraaeo.blogspot.com/2026/12/blog-post.html",
+      "titulo": "Por que minha empresa não aparece nas respostas das IAs? Um diagnóstico em cinco etapas",
+      "idioma": "pt-BR",
+      "data_publicacao": "2026-12-31T10:50:00-03:00",
+      "data_modificacao": "2026-12-31T10:50:49-03:00",
+      "status": "publicado_verificado",
+      "grupo_principal": "E02",
+      "subgrupo_principal": "E02-S01",
+      "tema_lema_id": null,
+      "temas_planejados_nao_publicados": true,
+      "anterior": null,
+      "motivo_anterior_ausente": "artigo inaugural",
+      "site_oficial": "https://dapura.ia.br/",
+      "pilar": "https://dapura.ia.br/blog/aeo-e-mecanismos-de-resposta/",
+      "referencias_no_corpo": [
+        "https://dapura.ia.br/aeo/o-que-e-aeo/",
+        "https://dapura.ia.br/aeo/grafo-semantico/",
+        "https://dapura.ia.br/aeo/auditoria/",
+        "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+        "https://dapuraaeo.blogspot.com/#topicos",
+        "https://dapura.ia.br/"
+      ],
+      "schema": "https://dapuraaeo.blogspot.com/2026/12/blog-post.html#artigo"
+    }
+  ]
+}

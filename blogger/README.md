@@ -1,5 +1,8 @@
 # Biblioteca editorial complementar — daPura AEO
 
+## R267 — biblioteca publicada
+[Temas pesquisáveis](https://dapuraaeo.blogspot.com/#topicos), [Mapa estratégico](https://dapuraaeo.blogspot.com/#mapa-estrategico), [18 FAQs editoriais](https://dapuraaeo.blogspot.com/#faq) e [abrangência oficial](https://dapura.ia.br/abrangencia/). Os 16 grupos, 41 subgrupos, 41 destinos institucionais, artigo inaugural e sitemap próprios foram preservados. Novo conteúdo editorial deve continuar original; não reproduzir a matriz do mapa nem as 124 FAQs institucionais.
+
 **Canal:** [https://dapuraaeo.blogspot.com/](https://dapuraaeo.blogspot.com/). **Fonte institucional:** [https://dapura.ia.br/](https://dapura.ia.br/). A biblioteca não é uma cópia do site institucional: publica artigos originais, guias e aplicações, enquanto o site conserva páginas-pilar, serviços, planos, FAQ e contato. Cada publicação tem canonical próprio e a mesma entidade publicadora.
 
 ## Taxonomia e rastreabilidade

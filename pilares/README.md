@@ -50,3 +50,6 @@ Fonte R216 integralmente comparada; HTTP não confirmado nesta revisão. O FAQ c
 [Biblioteca editorial](../blogger/README.md) · [taxonomia](../blogger/taxonomia.csv) · [publicações verificadas](../blogger/publicacoes.json).
 
 Canal público complementar, mesma entidade institucional e taxonomia de 16 grupos/41 subgrupos; artigos originais, não cópia do site. [Indicadores de IA e AEO](https://dapuraaeo.blogspot.com/#indicadores) referenciam o Painel à Vista oficial. Sem alterações nos QIDs nem promessa de indexação ou resultados.
+
+## R268 — classificação vigente
+16 páginas-pilar e 41 subgrupos preservados; cada um dos 41 endereços na taxonomia Blogger foi conferido contra a fonte R266. [Blogger R267](https://dapuraaeo.blogspot.com/#topicos) permite filtrar grupos e abrir os subgrupos. 124 FAQs centrais e 48 FAQs locais no site; 18 FAQs editoriais no Blogger. Os 1.000 temas/lemas da v2.8 são planejamento, não artigos publicados.
